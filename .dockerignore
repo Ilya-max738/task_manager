@@ -1,0 +1,45 @@
+# Игнорируем системные файлы
+.git/
+.gitignore
+.gitattributes
+.DS_Store
+Thumbs.db
+
+# Игнорируем IDE файлы
+.idea/
+*.iml
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# Игнорируем лог-файлы и временные файлы
+*.log
+logs/
+temp/
+tmp/
+
+# Игнорируем сборочные артефакты (САМОЕ ВАЖНОЕ!)
+target/           # Maven
+build/            # Gradle
+out/
+bin/
+.classpath
+.project
+.settings/
+
+# Игнорируем зависимости (для многоступенчатой сборки)
+~/.m2/            # Локальный Maven репозиторий
+.mvn/wrapper/     # Но НЕ .mvn/wrapper/maven-wrapper.properties!
+.gradle/          # Gradle cache
+
+# Игнорируем конфиги
+*.properties
+*.yml
+*.yaml
+!src/main/resources/**  # Исключение: ресурсы приложения
+
+# Игнорируем документацию
+README.md
+CHANGELOG.md
+LICENSE

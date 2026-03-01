@@ -1,0 +1,6 @@
+Log info message: ControllersTask.showResult: user operation was called; Time: 2026-02-28T22:56:47.732118900
+Log info message: FragmentedTaskDao.getFragmentedTaskByDate: the database has been accessed; Time: 2026-02-28T22:56:47.743773300
+Log debug message: ServiceTask.getResult: service task method was called; Time: 2026-02-28T22:56:48.168317900
+Log info message: ControllersTask.showResult: user operation was called; Time: 2026-02-28T23:03:58.390096900
+Log info message: FragmentedTaskDao.getFragmentedTaskByDate: the database has been accessed; Time: 2026-02-28T23:03:58.402347100
+Log debug message: ServiceTask.getResult: service task method was called; Time: 2026-02-28T23:03:58.728928800
